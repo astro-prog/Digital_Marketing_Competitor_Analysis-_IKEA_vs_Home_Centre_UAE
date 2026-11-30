@@ -3,6 +3,8 @@
 ## Project Overview
 
 This project explores the digital marketing strategies of IKEA and Home Centre in the UAE furniture retail market. Using Power BI, the analysis identifies competitive differences and opportunities across digital advertising, SEO, content marketing and website performance.
+- **Medium Case Study:** [Insert Medium article link]
+
 
 ## Project Objectives
 
